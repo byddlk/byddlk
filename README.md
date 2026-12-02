@@ -1,28 +1,22 @@
 <!-- Upload these files from docs/ to your GitHub profile repository root alongside README.md:
-     1. byddlk-banner-github-linkedin.png
-     2. byddlk-readme-showcase.png
-     3. byddlk-readme-divider.svg
+     1. byddlk-readme-hero.png
+     2. byddlk-readme-process.png
+     3. byddlk-readme-packages.png
+     4. byddlk-readme-divider.svg
 -->
 <div align="center">
 
 <a href="https://byddlk.com/en/">
-  <img src="./byddlk-banner-github-linkedin.png" alt="byDDLK Independent Web Designer and Developer" width="100%" />
+  <img src="./byddlk-readme-hero.png" alt="byDDLK · Websites for your business that explain what you do." width="100%" />
 </a>
 
 <br /><br />
 
-<strong>Independent Web Designer &amp; Developer.</strong><br />
-Business, brand, and catalog websites built around what you need, with fast technology and SEO for Google and AI search.<br />
-<sub>Based in Bogor, Indonesia · Working Worldwide</sub>
-
-<br /><br />
-
-<a href="https://byddlk.com/en/"><img src="https://img.shields.io/badge/Website-byddlk.com-10b981?style=for-the-badge" alt="Website" /></a>
-<a href="https://byddlk.com/en/showcase/"><img src="https://img.shields.io/badge/Showcase-Prototypes-162a20?style=for-the-badge" alt="Showcase" /></a>
-<a href="https://byddlk.com/en/pricing/"><img src="https://img.shields.io/badge/Packages-View_Options-162a20?style=for-the-badge" alt="Packages" /></a>
-<a href="https://byddlk.com/en/about/"><img src="https://img.shields.io/badge/About-How_I_Work-162a20?style=for-the-badge" alt="About" /></a>
-<a href="https://byddlk.com/en/manifesto/"><img src="https://img.shields.io/badge/Manifesto-Working_Rules-162a20?style=for-the-badge" alt="Manifesto" /></a>
-<a href="https://byddlk-client-portal.pages.dev/"><img src="https://img.shields.io/badge/Client_Portal-Workspace-047857?style=for-the-badge" alt="Client Portal" /></a>
+<a href="https://byddlk.com/en/"><img src="https://img.shields.io/badge/BYDDLK-WEBSITE-047857?style=for-the-badge&labelColor=14201a" alt="byDDLK Website" /></a>
+<a href="https://byddlk.com/en/pricing/"><img src="https://img.shields.io/badge/PACKAGES-VIEW_OPTIONS-ebebe6?style=for-the-badge&labelColor=14201a" alt="Website Packages" /></a>
+<a href="https://byddlk.com/en/about/"><img src="https://img.shields.io/badge/ABOUT-HOW_I_WORK-ebebe6?style=for-the-badge&labelColor=14201a" alt="About byDDLK" /></a>
+<a href="https://byddlk.com/en/manifesto/"><img src="https://img.shields.io/badge/MANIFESTO-WORKING_RULES-ebebe6?style=for-the-badge&labelColor=14201a" alt="The Manifesto" /></a>
+<a href="https://byddlk-client-portal.pages.dev/"><img src="https://img.shields.io/badge/CLIENT_PORTAL-WORKSPACE-ebebe6?style=for-the-badge&labelColor=14201a" alt="Client Portal" /></a>
 
 </div>
 
@@ -44,11 +38,10 @@ Business, brand, and catalog websites built around what you need, with fast tech
     <td width="54%" valign="top">
       <h3>What changes for your business.</h3>
       <ul>
-        <li>The page order follows the questions people already ask you by message or phone.</li>
-        <li>Every section and feature serves a clear purpose for visitors.</li>
-        <li>Once final payment clears, I hand over your website files and domain access registered under your name.</li>
-        <li>Cloudflare hosting carries no monthly fee within the provider's fair-use limits.</li>
-        <li>Two revision rounds included before launch.</li>
+        <li><strong>Built Around Visitor Questions:</strong> The page order follows the questions people already ask you by message or phone. Right after opening the site, visitors see what you offer and how to get in touch.</li>
+        <li><strong>Lightweight Pages Without Heavy Plugins:</strong> Fewer plugins and scripts help keep pages lightweight. Load time still depends on the visitor's device and connection.</li>
+        <li><strong>Focused on What Visitors Need:</strong> I leave out sections that do not help visitors understand your services. Key details and your contact link stay easy to find.</li>
+        <li><strong>Full Ownership After Completion:</strong> Once final payment clears, I hand over your website files and domain access registered under your name. Cloudflare hosting carries no monthly fee within the provider's fair-use limits.</li>
       </ul>
     </td>
   </tr>
@@ -58,91 +51,47 @@ Business, brand, and catalog websites built around what you need, with fast tech
 <img src="./byddlk-readme-divider.svg" alt="" width="100%" height="2" />
 <br />
 
-## From brief to your live website.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <code>STAGE 1 · RESEARCH AND DRAFT</code>
-      <h4>Market and Audience Research</h4>
-      <p>
-        I study competitors and your target audience before designing a page. Those findings guide the visual direction and the full copy draft written from the notes you share.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <code>STAGE 2 · LAYOUT AND MENUS</code>
-      <h4>Planning the Layout for Phones First</h4>
-      <p>
-        I arrange each page for phone screens first, then adapt it for larger monitors. Contact links sit close to the details visitors check before reaching out.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <code>STAGE 3 · SCOPE AND QUOTE</code>
-      <h4>Written Scope and Fixed Price</h4>
-      <p>
-        Once the page plan fits, I send a written breakdown of pages, timeline, and the fixed total before any build work starts.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <code>STAGE 4 · LAUNCH AND HANDOVER</code>
-      <h4>Building and Handing Over Access</h4>
-      <p>
-        I keep the build lightweight and test the finished pages on phones and computers before handover. Once final payment clears, I transfer the agreed files and account access.
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./byddlk-readme-process.png" alt="From brief to your live website: Market and Audience Research, Planning the Layout for Phones First, Written Scope and Fixed Price, Building and Handing Over Access." width="100%" />
+</div>
 
 <br />
 <img src="./byddlk-readme-divider.svg" alt="" width="100%" height="2" />
 <br />
 
-## Website Packages
+<div align="center">
+  <a href="https://byddlk.com/en/pricing/">
+    <img src="./byddlk-readme-packages.png" alt="Website Packages: Landing Page, Business and Brand Website, Brand Storytelling Website." width="100%" />
+  </a>
+</div>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Landing Page</h3>
-      <p><kbd>1 Custom Page</kbd> <kbd>7 to 10 days</kbd></p>
-      <p>
-        One landing page with copy written around your customers. It loads fast on phones and laptops and points visitors to contact you.
-      </p>
-      <details>
-        <summary>Key Deliverables</summary>
+<br />
+
+<details>
+  <summary><strong>Full Scope &amp; Deliverables</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="33%" valign="top">
+        <h4>Landing Page</h4>
         <ul>
           <li>1 custom page that loads fast on phones and laptops</li>
           <li>Competitor positioning and original page copywriting</li>
           <li>Direct lead routing to your verified email or direct call</li>
           <li>Tested on real mobile and desktop screens before launch</li>
         </ul>
-      </details>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Business &amp; Brand Website</h3>
-      <p><kbd>Up to 4 Pages</kbd> <kbd>~21 days</kbd></p>
-      <p>
-        A structured 4-page business website presenting your services, working standards, and real proof, with up to 2 interactive tools included when useful for your visitors.
-      </p>
-      <details>
-        <summary>Key Deliverables</summary>
+      </td>
+      <td width="33%" valign="top">
+        <h4>Business &amp; Brand Website</h4>
         <ul>
           <li>Up to 4 custom pages (Home, About, Services, Contact)</li>
           <li>Industry research and original copy across every page</li>
           <li>Up to 2 interactive tools included (cost estimator, filter, or before and after comparison)</li>
           <li>Standard technical SEO plus verified business entity data for Google Search</li>
         </ul>
-      </details>
-    </td>
-    <td width="34%" valign="top">
-      <h3>Brand Storytelling Website</h3>
-      <p><kbd>Up to 4 Pages · Guided Scroll Motion</kbd> <kbd>21 to 30 days</kbd></p>
-      <p>
-        Everything in Business &amp; Brand Website paired with guided scroll pacing across 1 to 3 key desktop sections, natural mobile scrolling, and up to 4 interactive tools when your business needs them.
-      </p>
-      <details>
-        <summary>Key Deliverables</summary>
+      </td>
+      <td width="34%" valign="top">
+        <h4>Brand Storytelling Website</h4>
         <ul>
           <li>Everything in Business &amp; Brand Website (up to 4 custom pages + research &amp; copy)</li>
           <li>Guided scroll motion across 1 to 3 key desktop sections, with fast natural scrolling on mobile</li>
@@ -150,37 +99,14 @@ Business, brand, and catalog websites built around what you need, with fast tech
           <li>Visitor selections attached directly to incoming email</li>
           <li>Multi-page technical SEO, business entity data, and Breadcrumb navigation across all pages</li>
         </ul>
-      </details>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://byddlk.com/en/pricing/"><img src="https://img.shields.io/badge/View_Package_Options-byddlk.com%2Fen%2Fpricing-10b981?style=for-the-badge" alt="View Package Options" /></a>
-</p>
-
-<br />
-<img src="./byddlk-readme-divider.svg" alt="" width="100%" height="2" />
-<br />
-
-## Case Studies &amp; Website Prototypes
-
-Simulated website prototypes showing how page structure and features can address common business needs.
-
-<p align="center">
-  <a href="https://byddlk.com/en/showcase/">
-    <img src="./byddlk-readme-showcase.png" alt="Simulated Website Prototypes: Velvet Oven, Nexus Law, Aethra Studio" width="100%" />
-  </a>
-</p>
-
-<details>
-  <summary>Prototype Breakdown</summary>
-  <ul>
-    <li><strong>Velvet Oven (Direct Sales · F&amp;B / Direct Ordering):</strong> In this prototype, visitors pick menu items and send a formatted order request by email or web inquiry without installing a separate app. Variants: <code>Basic Catalogue</code>, <code>Advanced Spreadsheet</code>, <code>Pro Admin Panel CMS</code>.</li>
-    <li><strong>Nexus Law (Lead Gen · Consulting / Lead Generation):</strong> This prototype demonstrates a clearer path for prospective clients to review services and request a consultation.</li>
-    <li><strong>Aethra Studio (Brand Trust · Agency / Brand Authority):</strong> In this prototype scenario, aligning the website presentation with corporate expectations helps prospective clients evaluate the work before starting a conversation.</li>
-  </ul>
+      </td>
+    </tr>
+  </table>
 </details>
+
+<p align="center">
+  <a href="https://byddlk.com/en/pricing/"><img src="https://img.shields.io/badge/PACKAGES-VIEW_WEBSITE_PACKAGES-047857?style=for-the-badge&labelColor=14201a" alt="View Website Packages" /></a>
+</p>
 
 <br />
 <img src="./byddlk-readme-divider.svg" alt="" width="100%" height="2" />
@@ -214,7 +140,7 @@ Simulated website prototypes showing how page structure and features can address
 </blockquote>
 
 <p>
-  <a href="https://pagespeed.web.dev/analysis?url=https://byddlk.com"><img src="https://img.shields.io/badge/Google_PageSpeed-Verify_Speed-162a20?style=for-the-badge&logo=pagespeedinsights&logoColor=10b981" alt="Verify via Google PageSpeed" /></a>
+  <a href="https://pagespeed.web.dev/analysis?url=https://byddlk.com"><img src="https://img.shields.io/badge/GOOGLE_PAGESPEED-VERIFY_SPEED-ebebe6?style=for-the-badge&labelColor=14201a&logo=pagespeedinsights&logoColor=10b981" alt="Verify via Google PageSpeed" /></a>
 </p>
 
 </div>
@@ -234,7 +160,7 @@ Simulated website prototypes showing how page structure and features can address
 <br />
 
 <p>
-  <a href="mailto:hello@byddlk.com?subject=Website%20Inquiry%20%7C%20byDDLK"><img src="https://img.shields.io/badge/Email-hello%40byddlk.com-10b981?style=for-the-badge" alt="Email hello@byddlk.com" /></a>
+  <a href="mailto:hello@byddlk.com?subject=Website%20Inquiry%20%7C%20byDDLK"><img src="https://img.shields.io/badge/EMAIL-hello%40byddlk.com-047857?style=for-the-badge&labelColor=14201a" alt="Email hello@byddlk.com" /></a>
 </p>
 
 <br />
