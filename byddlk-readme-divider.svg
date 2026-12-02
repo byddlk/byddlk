@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2" viewBox="0 0 1200 2" preserveAspectRatio="none">
   <defs>
-    <linearGradient id="byddlk-hairline" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0f1d17" stop-opacity="0" />
-      <stop offset="25%" stop-color="#10b981" stop-opacity="0.35" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.85" />
-      <stop offset="75%" stop-color="#10b981" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#0f1d17" stop-opacity="0" />
+    <linearGradient id="byddlk-sand-hairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14201a" stop-opacity="0" />
+      <stop offset="15%" stop-color="#14201a" stop-opacity="0.16" />
+      <stop offset="45%" stop-color="#047857" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#047857" stop-opacity="0.55" />
+      <stop offset="85%" stop-color="#14201a" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#14201a" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="2" fill="url(#byddlk-hairline)" />
+  <rect width="1200" height="2" fill="url(#byddlk-sand-hairline)" />
 </svg>
