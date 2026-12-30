@@ -16,7 +16,7 @@
 <a href="https://byddlk.com/en/pricing/"><img src="https://img.shields.io/badge/PACKAGES-VIEW_OPTIONS-ebebe6?style=for-the-badge&labelColor=14201a" alt="Website Packages" /></a>
 <a href="https://byddlk.com/en/about/"><img src="https://img.shields.io/badge/ABOUT-HOW_I_WORK-ebebe6?style=for-the-badge&labelColor=14201a" alt="About byDDLK" /></a>
 <a href="https://byddlk.com/en/manifesto/"><img src="https://img.shields.io/badge/MANIFESTO-WORKING_RULES-ebebe6?style=for-the-badge&labelColor=14201a" alt="The Manifesto" /></a>
-<a href="https://byddlk-client-portal.pages.dev/"><img src="https://img.shields.io/badge/CLIENT_PORTAL-WORKSPACE-ebebe6?style=for-the-badge&labelColor=14201a" alt="Client Portal" /></a>
+<a href="https://portal.byddlk.com/"><img src="https://img.shields.io/badge/CLIENT_PORTAL-WORKSPACE-ebebe6?style=for-the-badge&labelColor=14201a" alt="Client Portal" /></a>
 
 </div>
 
@@ -166,11 +166,9 @@
 <br />
 
 <p>
-  <a href="https://github.com">GitHub</a> ·
-  <a href="https://dribbble.com">Dribbble</a> ·
-  <a href="https://behance.net">Behance</a> ·
-  <a href="https://linkedin.com">LinkedIn</a> ·
-  <a href="https://upwork.com">Upwork</a>
+  <a href="https://github.com/byddlk">GitHub</a> ·
+  <a href="https://contra.com/deniherdiana">Contra</a> ·
+  <a href="https://www.linkedin.com/in/deniherdiana73">LinkedIn</a>
 </p>
 
 </div>
